@@ -33,3 +33,10 @@ You can test that setup was successful by visiting the task manager UI:
 http://your-project/task-scheduler
 ```
 That's it! You should be able to use the package now locally and begin your work.
+
+# Running Tests
+### Step 1
+`cd` into your projects root directory.
+
+### Step 2
+Run the following command 
