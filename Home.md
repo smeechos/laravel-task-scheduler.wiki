@@ -1,4 +1,4 @@
-Welcome to the laravel-task-scheduler wiki! Any updates or notifications will be left on this page, and all documentation will be housed in this Wiki. Please see any of the below links for help:
+Welcome to the **Laravel Task Scheduler Wiki**! All documentation for the package can be found here, and any updates or notifications will be left on this page. Please see any of the below links for help:
 
 1. [Installation Guide](https://github.com/smeechos/laravel-task-scheduler/wiki/Installation-Guide)
 2. [Developer Guide](https://github.com/smeechos/laravel-task-scheduler/wiki/Developer-Guide)
