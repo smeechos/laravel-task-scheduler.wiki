@@ -36,7 +36,16 @@ That's it! You should be able to use the package now locally and begin your work
 
 # Running Tests
 ### Step 1
-`cd` into your projects root directory.
+`cd` into the directory where you have put the copy of the repo. If you followed the above setup guide, it should look something like this:
+```
+cd packages/smeechos/laravel-task-scheduler
+```
 
 ### Step 2
-Run the following command 
+Run the following command:
+```
+../../../vendor/bin/phpunit
+```
+
+You should see output similar to the below image:
+![Settings Page](https://github.com/smeechos/laravel-task-scheduler/blob/master/images/unit-tests.png?raw=true "Settings Page")
